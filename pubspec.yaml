@@ -10,11 +10,11 @@ dependencies:
   flutter:
     sdk: flutter
   # Gunakan versi baru ini, dengan binding yang diperbarui
-  ffmpeg_kit_flutter_new: ^1.4.1 
+ dependencies:
+  flutter:
+    sdk: flutter
+  ffmpeg_kit_flutter_android: ^1.7.0   # Ganti dengan paket ini
   file_picker: ^8.1.2
   path_provider: ^2.1.4
   path: ^1.9.0
   permission_handler: ^11.3.1
-
-flutter:
-  uses-material-design: true
