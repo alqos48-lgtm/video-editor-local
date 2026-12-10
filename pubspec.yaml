@@ -1,20 +1,27 @@
+
 name: video_editor_local
-description: Video editor offline pribadi
+description: Aplikasi editor video lokal untuk Android.
 publish_to: 'none'
+
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: '>=3.10.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
-  # Gunakan versi baru ini, dengan binding yang diperbarui
- dependencies:
-  flutter:
+
+  file_picker: ^13.6.1
+  video_player: ^2.14.1
+  path_provider: ^2.1.6
+  ffmpeg_kit_flutter_new_min_gpl: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
     sdk: flutter
-  ffmpeg_kit_flutter_android: ^1.7.0   # Ganti dengan paket ini
-  file_picker: ^8.1.2
-  path_provider: ^2.1.4
-  path: ^1.9.0
-  permission_handler: ^11.3.1
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
